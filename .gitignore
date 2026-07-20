@@ -1,0 +1,6 @@
+.DS_Store
+dist/
+*.crx
+*.pem
+*.log
+node_modules/

@@ -1,0 +1,24 @@
+name: Feature request
+description: Propose a focused improvement to OmniFZF
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow problem
+      description: Describe the concrete address-bar workflow that is currently slow or impossible.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: The proposal can remain local-first and does not require remote code or telemetry.

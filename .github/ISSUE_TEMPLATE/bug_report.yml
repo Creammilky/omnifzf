@@ -1,0 +1,36 @@
+name: Bug report
+description: Report incorrect matching, ranking, or navigation behavior
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: input
+    id: chrome
+    attributes:
+      label: Chrome version and OS
+      placeholder: Chrome 150 on macOS 15
+    validations:
+      required: true
+  - type: input
+    id: query
+    attributes:
+      label: Query
+      description: Remove private URLs and names.
+      placeholder: ": ext" or "b: paper"
+    validations:
+      required: true
+  - type: dropdown
+    id: selection
+    attributes:
+      label: Selected row
+      options:
+        - First/default result
+        - Later result selected with arrow keys
+        - No result
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
